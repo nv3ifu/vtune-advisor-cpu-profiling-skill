@@ -154,11 +154,49 @@ powershell -ExecutionPolicy Bypass -File check_env.ps1
 
 ---
 
-## ⚠️ 注意事项
+## 🔧 VTune Profiler 支持的分析类型
 
-以下分析类型需要 **管理员权限** 运行：
-- `uarch-exploration` - 微架构探索
-- `memory-access` - 内存访问分析
+### CPU 核心分析（Windows 常用）
+
+| 序号 | 分析类型 | 说明 |
+|------|----------|------|
+| 1 | `performance-snapshot` | 快速性能快照，判断瓶颈方向 |
+| 2 | `hotspots` | 热点分析（最常用，定位 CPU 热点函数） |
+| 3 | `threading` | 线程分析，定位线程等待与锁竞争 |
+| 4 | `memory-consumption` | 内存消耗分析 |
+| 5 | `memory-access` | 内存访问分析 ⚠️ **需管理员权限** |
+| 6 | `uarch-exploration` | 微架构探索 ⚠️ **需管理员权限** |
+| 7 | `anomaly-detection` | 异常检测 |
+| 8 | `hpc-performance` | 高性能计算分析 |
+| 9 | `io` | I/O 分析 |
+| 10 | `system-overview` | 系统级概览 |
+
+### 专项/平台相关分析
+
+| 分析类型 | 说明 |
+|----------|------|
+| `tsx-exploration` | TSX 事务性同步扩展探索 |
+| `tsx-hotspots` | TSX 热点分析 |
+| `sgx-hotspots` | SGX 安全飞地热点分析 |
+| `gpu-hotspots` | GPU 热点分析 |
+| `gpu-offload` | GPU 卸载分析 |
+| `npu` | NPU 神经处理单元分析 |
+| `xpu-offload` | XPU 卸载分析 |
+| `fpga-interaction` | FPGA 交互分析 |
+| `graphics-rendering` | 图形渲染分析（预览版） |
+
+---
+
+## 🔧 Intel Advisor 支持的分析类型
+
+| 序号 | 分析类型 | 说明 |
+|------|----------|------|
+| 1 | `survey` | 调查分析，识别最耗时的循环 |
+| 2 | `tripcounts` | 循环迭代次数分析 |
+| 3 | `dependencies` | 依赖关系分析 |
+| 4 | `suitability` | 适用性分析 |
+| 5 | `roofline` | 屋顶线分析（计算强度评估） |
+| 6 | `vectorization` | 向量化分析 |
 
 ---
 
