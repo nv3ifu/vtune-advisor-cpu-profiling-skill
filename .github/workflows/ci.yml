@@ -1,0 +1,16 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  lint:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Python syntax check
+        run: |
+          python -m py_compile tools/vtune_advisor_report.py

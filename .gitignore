@@ -1,0 +1,20 @@
+# VTune / Advisor outputs
+vtune_reports/
+advisor_reports/
+analysis_output/
+analysis/
+
+# Results
+*.csv
+*.vtune
+*.tb6
+*.tb7
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+.idea/

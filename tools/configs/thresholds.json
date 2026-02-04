@@ -1,0 +1,7 @@
+{
+  "top_n": 10,
+  "cpu_time_share_warn": 0.30,
+  "wait_time_share_warn": 0.20,
+  "vectorization_efficiency_low": 0.50,
+  "memory_bound_high": 0.60
+}
